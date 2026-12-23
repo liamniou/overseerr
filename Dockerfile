@@ -1,4 +1,4 @@
-FROM node:26.15.1-alpine AS BUILD_IMAGE
+FROM node:24.24.0-alpine AS BUILD_IMAGE
 
 WORKDIR /app
 
@@ -34,7 +34,7 @@ RUN touch config/DOCKER
 RUN echo "{\"commitTag\": \"${COMMIT_TAG}\"}" > committag.json
 
 
-FROM node:26.15.1-alpine
+FROM node:24.24.0-alpine
 
 WORKDIR /app
 
